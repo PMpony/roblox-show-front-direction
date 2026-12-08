@@ -104,6 +104,8 @@ Studio’s built-in collision setting (same flag the plugin toggles):
 
 - **FPS muzzle check** — confirm FRONT is the real fire direction before tracers / hitscan  
 - **Relative facing** — multi-select two parts and see yaw vs `REF` (catch 180° flips)  
+- **Flip Front** — when FRONT is backward, flip facing via pivot only; mesh appearance stays put (undoable)  
+- **Collision Mesh** — one click toggles Studio decomposition geometry to compare visual mesh vs hitbox (“air walls”)  
 - **PrimaryPart setup** — spot models missing `PrimaryPart` while aligning axes  
 - **Imported mesh axes** — quickly see if LookVector matches what the mesh looks like 
 
